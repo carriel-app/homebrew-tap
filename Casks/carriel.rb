@@ -78,9 +78,14 @@ cask "carriel" do
   # it deletes a pouch that is only here, and empties the container; the pouch
   # stays for the person's other Macs. The App Group container holds only the
   # agent's socket and lock; macOS may ask before Homebrew can trash it.
+  # "Carriel MCP" (1.1.0) holds a copy of each AI app's settings as they were
+  # before an agent was connected, other tools' keys included, so it goes. An
+  # app that is still connected keeps Carriel's entry in its settings, which
+  # opens nothing: Disconnect (Settings › Agents) takes it out first.
   zap trash: [
     "~/Library/Application Scripts/dev.carriel.app.agent",
     "~/Library/Application Scripts/RD9TC9MV83.dev.carriel.app",
+    "~/Library/Application Support/Carriel MCP",
     "~/Library/Application Support/Carriel Updater",
     "~/Library/Application Support/Carriel",
     "~/Library/Caches/Carriel",
