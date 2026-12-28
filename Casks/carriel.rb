@@ -25,8 +25,8 @@
 #                   says @VERSION@ and @SHA256@: that one is the template.
 # ============================================================
 cask "carriel" do
-  version "1.0.7"
-  sha256 "1e7f63ceb262ff060ade6a5304bd076c1a19fb2dd0d0a24c96f4d32c7139ab66"
+  version "1.1.0"
+  sha256 "d978e811b99a67fb9b12e43cfb3ca32db462208da5c4b8c5efaf51a56ec0db9d"
 
   url "https://dl.carriel.dev/pouch/Carriel-#{version}-arm64.dmg"
   name "Carriel"
